@@ -47,7 +47,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("libs") {
-            version("micronaut", "5.0.2")
+            version("micronaut", "5.1.0")
             version("gson", "2.13.2")
             version("paper", "26.1.2.build.74-stable")
             version("vaultApi", "1.7")

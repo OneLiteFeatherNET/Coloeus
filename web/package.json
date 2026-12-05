@@ -29,26 +29,26 @@
     "@material/material-color-utilities": "0.4.0",
     "@vueuse/nuxt": "14.4.0",
     "ioredis": "5.11.1",
-    "jose": "6.2.13",
+    "jose": "6.2.19",
     "nuxt": "4.5.2",
-    "unstorage": "1.17.5",
-    "vue": "3.5.41"
+    "unstorage": "1.17.6",
+    "vue": "3.5.47"
   },
   "devDependencies": {
-    "@iconify-json/material-symbols": "1.2.96",
+    "@iconify-json/material-symbols": "1.2.102",
     "@nuxt/eslint": "1.17.0",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@types/node": "26.2.0",
-    "@vitejs/plugin-vue": "6.0.10",
+    "@vitejs/plugin-vue": "6.0.11",
     "@vue/test-utils": "2.4.11",
     "eslint": "10.8.1",
     "eslint-plugin-vuejs-accessibility": "2.5.0",
-    "happy-dom": "20.11.2",
+    "happy-dom": "20.11.15",
     "openapi-typescript": "7.13.0",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "vitest": "4.1.10",
-    "vue-tsc": "3.3.9"
+    "vitest": "4.1.12",
+    "vue-tsc": "3.3.14"
   }
 }

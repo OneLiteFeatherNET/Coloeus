@@ -50,7 +50,7 @@ dependencyResolutionManagement {
             version("micronaut", "5.0.2")
             version("gson", "2.13.2")
             version("paper", "26.1.2.build.74-stable")
-            version("vaultApi", "1.7")
+            version("vaultApi", "1.7.1")
             version("shadow", "9.6.1")
             version("cyclonedx", "3.6.1")
 

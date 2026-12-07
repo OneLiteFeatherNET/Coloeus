@@ -49,7 +49,7 @@ dependencyResolutionManagement {
         create("libs") {
             version("micronaut", "5.1.0")
             version("gson", "2.15.0")
-            version("paper", "26.2.build.84-stable")
+            version("paper", "26.2.build.85-stable")
             version("vaultApi", "1.7.1")
             version("shadow", "9.6.1")
             version("cyclonedx", "3.6.1")

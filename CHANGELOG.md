@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.4.2](https://github.com/OneLiteFeatherNET/Coloeus/compare/v0.4.1...v0.4.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @fontsource-variable/roboto-flex to v5.3.2 ([#42](https://github.com/OneLiteFeatherNET/Coloeus/issues/42)) ([0c11352](https://github.com/OneLiteFeatherNET/Coloeus/commit/0c113527df9c27fa073cbedcfe98eef5e65e1727))
+* **deps:** update dependency com.github.milkbowl:vaultapi to v1.7.1 ([#27](https://github.com/OneLiteFeatherNET/Coloeus/issues/27)) ([a7c1ad8](https://github.com/OneLiteFeatherNET/Coloeus/commit/a7c1ad839d3a4f19d7300fd62ed341d67a6ebf61))
+* **deps:** update dependency com.google.code.gson:gson to v2.14.0 ([#31](https://github.com/OneLiteFeatherNET/Coloeus/issues/31)) ([6c4be04](https://github.com/OneLiteFeatherNET/Coloeus/commit/6c4be04c26648c854bbc9134f487906d420b35ce))
+* **deps:** update dependency com.google.code.gson:gson to v2.15.0 ([#37](https://github.com/OneLiteFeatherNET/Coloeus/issues/37)) ([46fe2a5](https://github.com/OneLiteFeatherNET/Coloeus/commit/46fe2a59f8a59ec84d842d664cb3bfc11bd8b175))
+* **deps:** update dependency io.papermc.paper:paper-api to v26.2.build.83-stable ([#32](https://github.com/OneLiteFeatherNET/Coloeus/issues/32)) ([2b86071](https://github.com/OneLiteFeatherNET/Coloeus/commit/2b860715e8e7b351c2d883fcb98451de65c5e0d9))
+* **deps:** update dependency io.papermc.paper:paper-api to v26.2.build.84-stable ([#38](https://github.com/OneLiteFeatherNET/Coloeus/issues/38)) ([778957e](https://github.com/OneLiteFeatherNET/Coloeus/commit/778957e4f96fe71dc2141288bbbf0bca933c6b82))
+* **deps:** update dependency io.papermc.paper:paper-api to v26.2.build.85-stable ([#39](https://github.com/OneLiteFeatherNET/Coloeus/issues/39)) ([06cdcce](https://github.com/OneLiteFeatherNET/Coloeus/commit/06cdcce4ee82d49789b10bd6558c84bd6b5858c1))
+* **deps:** update dependency io.papermc.paper:paper-api to v26.2.build.86-stable ([#40](https://github.com/OneLiteFeatherNET/Coloeus/issues/40)) ([a558178](https://github.com/OneLiteFeatherNET/Coloeus/commit/a55817852b2c32caad42b174d74898211256a59d))
+* **deps:** update patch updates ([#35](https://github.com/OneLiteFeatherNET/Coloeus/issues/35)) ([a7c6d17](https://github.com/OneLiteFeatherNET/Coloeus/commit/a7c6d17c74223b992661e4830a9225cb43614dd9))
+
 ## [0.4.1](https://github.com/OneLiteFeatherNET/Coloeus/compare/v0.4.0...v0.4.1) (2026-11-09)
 
 

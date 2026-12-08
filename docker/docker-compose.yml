@@ -2,7 +2,7 @@
 # docker compose -f docker/docker-compose.yml up -d
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     container_name: 'postgres_coloeus'
     environment:
       POSTGRES_DB: coloeus

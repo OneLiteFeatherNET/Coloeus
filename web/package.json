@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Staff web UI of Coloeus: Nuxt 4 pages served by a Nitro server that is the backend-for-frontend",
-  "packageManager": "pnpm@11.20.0",
+  "packageManager": "pnpm@12.27.0",
   "engines": {
     "node": "^24.0.0"
   },

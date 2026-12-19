@@ -2,14 +2,14 @@
 # The build stage installs from the lockfile and builds; the runtime stage carries only `.output` and runs as a
 # non-root user on port 3000. Settings come from the environment (see server/lib/config.ts).
 
-FROM node:24-bookworm-slim AS build
+FROM node:26-bookworm-slim AS build
 WORKDIR /app
 RUN corepack enable
 COPY . .
 RUN pnpm install --frozen-lockfile
 RUN pnpm build
 
-FROM node:24-bookworm-slim AS runtime
+FROM node:26-bookworm-slim AS runtime
 ENV NODE_ENV=production \
     HOST=0.0.0.0 \
     PORT=3000
